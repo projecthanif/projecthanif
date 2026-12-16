@@ -1,64 +1,14 @@
 # Hi, I'm Mustapha 👋
 
-**Laravel & TypeScript Developer · Dev Tools · APIs · SaaS**
+**Software Engineer · Backend Systems · Developer Tools · SaaS**
 
-[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](http://projecthanif.1hanif.click/)
-[![Resume](https://img.shields.io/badge/Resume-4CAF50?style=for-the-badge&logo=readme&logoColor=white)](https://docs.google.com/document/d/1e-_zp0yRnf0Vs-46L9qXv8qVz4H-Y6fKgcqjXo7HiwA/edit?tab=t.0)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamustapha213@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/projecthanif)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+2349061887329)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/projecthanif)
+I build software that solves practical problems, from backend systems and APIs to developer tools and SaaS products.
 
----
+My work spans backend engineering, frontend development, and product development. I enjoy understanding how things work under the hood, designing reliable systems, and turning ideas into useful software.
 
-## 🚀 About Me
+- 🔭 Building **[BragBox](https://www.bragbox.one)**, a SaaS product.
+- 🛠️ Creator of **[NativeMailer](https://github.com/projecthanif/nativemailer)** and **[RouteScope](https://github.com/projecthanif/routescope)**.
+- 💻 Working primarily with PHP, Laravel, TypeScript, and React.
+- 💬 Ask me about backend engineering, REST APIs, Laravel, developer tools, and SaaS.
 
-I'm a software developer passionate about building tools that make developers' lives easier. I specialize in **Laravel** and **TypeScript**, with experience shipping SaaS products, REST APIs, and native desktop applications.
-
-- 🔭 Currently building **[BragBox](https://www.bragbox.one)** — a SaaS product
-- 🛠️ Creator of **[NativeMailer](https://github.com/projecthanif/nativemailer)** (13 ⭐) and **[RouteScope](https://github.com/projecthanif/routescope)** (7 ⭐)
-  
-  -  💬 Ask me about **Laravel, NativePHP, Filament, TypeScript, REST APIs**
-     
-      - ---
-
-      ## 🛠️ Tech Stack
-
-      **Backend**
-
-      ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-      ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-      ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-
-      **Frontend**
-
-      ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-      ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-      ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-      **Tools & Platforms**
-
-      ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-      ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-      ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-      ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-      ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-      ---
-
-      ## 📌 Featured Projects
-
-      | Project | Description | Stars |
-      |---------|-------------|-------|
-      | [NativeMailer](https://github.com/projecthanif/nativemailer) | Cross-platform desktop app for catching & viewing emails during development. Built with Laravel & NativePHP. | ⭐ 13 |
-      | [RouteScope](https://github.com/projecthanif/routescope) | Powerful route inspection tool for Laravel developers. Available on Packagist. | ⭐ 7 |
-
-      ---
-
-      ## 🐟 My Git Koi
-
-      <img src="koi/koi.gif" width="256" alt="A pixel-art koi generated from projecthanif's public GitHub activity" />
-
-      ---
-
-      *Open to collaborations, freelance projects, and exciting opportunities!*
+**Open to collaborations, freelance projects, and engineering opportunities.**
